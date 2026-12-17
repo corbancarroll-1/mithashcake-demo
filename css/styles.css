@@ -135,3 +135,18 @@ input::placeholder,textarea::placeholder{color:#7d6763}
   .site-nav.is-open{display:block}
   .site-nav ul{flex-direction:column;align-items:flex-start;padding:1rem 1.25rem 1.4rem;gap:1rem}
 }
+.arch.photo{padding:0;overflow:hidden}
+.arch.photo img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.status{display:flex;width:fit-content;align-items:center;gap:.55rem;margin-top:.9rem;padding:.35rem .9rem;border-radius:99px;border:1.5px solid var(--choc);font-weight:600;font-size:.9rem;text-decoration:none;background:#fff}
+.status .dot{width:9px;height:9px;border-radius:50%;background:#9b8a87}
+.status.is-open .dot{background:#2f9e5b;box-shadow:0 0 0 4px rgba(47,158,91,.2)}
+.status.is-closed .dot{background:var(--berry)}
+.gallery figure{margin:0;text-align:center;font-weight:700}
+.gallery img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 20px 20px;border:1.5px solid var(--choc);margin-bottom:.6rem}
+.cups{margin-top:1.6rem;border-radius:24px;border:1.5px solid var(--choc)}
+.reviews{padding:clamp(3rem,7vw,5rem) 0}
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;list-style:none;padding:0;margin:1rem 0 0}
+.rv li{background:var(--blush);border:1.5px solid var(--choc);border-radius:24px;padding:1.5rem;display:grid;gap:.8rem}
+.rv p{font-family:"Yeseva One",serif;font-size:1.2rem;line-height:1.35}
+.rv span{font-size:.9rem;color:var(--muted);font-weight:600}
+@media (max-width:900px){.rv{grid-template-columns:1fr}}

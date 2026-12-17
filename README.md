@@ -14,8 +14,9 @@ The home address is intentionally NOT shown on the site.
 ## Real vs. guessed
 | Item | Source |
 |---|---|
-| Name, phone, 4.8★ / 133 reviews, home bakery | Google Maps, Dec 2026 |
+| Name, phone, 4.8★ / 133 reviews, home bakery, hours Mon–Fri 10–6 / Sat 10–3, pickup + delivery, baker Niyati, eggless + Indian fusion desserts | Google Maps listing and reviews, Dec 2026 |
 | Prices, flavors, lead times, pickup note | **Guess**. Confirm all |
-| Gallery | Placeholders. Pull the baker's own cake photos from Google/social |
+| Photos | The baker's own photos ("By owner") on the Google listing |
+| Review quotes | Short excerpts from Google reviews |
 
 Yeseva One + Outfit (self-hosted, OFL). Strict CSP, accessible form, reduced-motion support. Form is a demo and sends nothing.
